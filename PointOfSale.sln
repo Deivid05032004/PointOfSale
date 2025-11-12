@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Data", "Data\Data.csproj", "{69055680-7CD7-4747-A90D-FFC603964A06}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Business", "Business\Business.csproj", "{F4D89057-3181-4846-8EB8-8FD852EF02C5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Entities", "Entities\Entities.csproj", "{6D1F739E-FAAD-4875-919D-E373D2BD2864}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{69055680-7CD7-4747-A90D-FFC603964A06}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{69055680-7CD7-4747-A90D-FFC603964A06}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{69055680-7CD7-4747-A90D-FFC603964A06}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{69055680-7CD7-4747-A90D-FFC603964A06}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F4D89057-3181-4846-8EB8-8FD852EF02C5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F4D89057-3181-4846-8EB8-8FD852EF02C5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F4D89057-3181-4846-8EB8-8FD852EF02C5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F4D89057-3181-4846-8EB8-8FD852EF02C5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6D1F739E-FAAD-4875-919D-E373D2BD2864}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6D1F739E-FAAD-4875-919D-E373D2BD2864}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6D1F739E-FAAD-4875-919D-E373D2BD2864}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6D1F739E-FAAD-4875-919D-E373D2BD2864}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A3493A6C-806E-4FA7-9ACB-2B91C816C1D1}
+	EndGlobalSection
+EndGlobal
